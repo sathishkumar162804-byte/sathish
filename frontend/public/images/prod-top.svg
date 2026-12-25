@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#FDF9FA"/><stop offset="100%" stop-color="#EFE8EA"/></radialGradient>
+    <linearGradient id="top" x1="170" y1="220" x2="430" y2="570" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#F2BFC5"/><stop offset="55%" stop-color="#DF9BA4"/><stop offset="100%" stop-color="#C97E88"/></linearGradient>
+    <filter id="sh" x="-15%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#7B434B" opacity="0.18"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="605" rx="115" ry="16" fill="#7B434B" opacity="0.1"/>
+  <g filter="url(#sh)">
+    <path d="M210 215 L170 250 L132 390 L192 405 L212 330 L218 545 Q300 562 382 545 L388 330 L408 405 L468 390 L430 250 L390 215 L360 215 L350 280 Q300 296 250 280 L240 215 Z" fill="url(#top)"/>
+    <g stroke="#B86B76" stroke-width="2" opacity="0.32">
+      <line x1="250" y1="295" x2="250" y2="542"/><line x1="275" y1="300" x2="275" y2="548"/>
+      <line x1="300" y1="302" x2="300" y2="550"/><line x1="325" y1="300" x2="325" y2="548"/>
+      <line x1="350" y1="295" x2="350" y2="542"/>
+    </g>
+    <path d="M240 215 L250 280 Q300 296 350 280 L360 215" stroke="#FFFFFF" stroke-width="3" opacity="0.55" fill="none"/>
+  </g>
+</svg>

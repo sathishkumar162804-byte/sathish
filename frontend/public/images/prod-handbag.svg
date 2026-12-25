@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="65%"><stop offset="0%" stop-color="#FDF8F9"/><stop offset="100%" stop-color="#EFE7E8"/></radialGradient>
+    <linearGradient id="bag" x1="120" y1="300" x2="480" y2="630" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#EAC0C5"/><stop offset="55%" stop-color="#D79CA4"/><stop offset="100%" stop-color="#BE7F88"/></linearGradient>
+    <filter id="sh" x="-15%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#5B343A" opacity="0.2"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="645" rx="185" ry="22" fill="#5B343A" opacity="0.1"/>
+  <g filter="url(#sh)">
+    <path d="M225 325 C225 180 375 180 375 325" stroke="#BE7F88" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <path d="M225 325 C225 180 375 180 375 325" stroke="#EABFC5" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M125 325 L475 325 L446 610 Q442 630 416 630 L184 630 Q158 630 154 610 Z" fill="url(#bag)"/>
+    <path d="M125 325 L475 325 L468 352 L132 352 Z" fill="#C98A93"/>
+    <rect x="282" y="348" width="36" height="44" rx="6" fill="#E6C37A"/>
+    <circle cx="300" cy="370" r="6" fill="#A67E33"/>
+    <path d="M168 345 L188 612 M432 345 L412 612" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 5" opacity="0.45"/>
+  </g>
+</svg>

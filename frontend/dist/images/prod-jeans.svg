@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#FAFBFD"/><stop offset="100%" stop-color="#E7EBF0"/></radialGradient>
+    <linearGradient id="denim" x1="170" y1="120" x2="430" y2="680" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#3A557D"/><stop offset="50%" stop-color="#283C5C"/><stop offset="100%" stop-color="#1B2A42"/></linearGradient>
+    <filter id="sh" x="-15%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#162235" opacity="0.2"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="705" rx="125" ry="18" fill="#162235" opacity="0.1"/>
+  <g filter="url(#sh)">
+    <path d="M190 135 L410 135 L428 240 L405 680 L325 680 L300 325 L275 680 L195 680 L172 240 Z" fill="url(#denim)"/>
+    <rect x="188" y="128" width="224" height="34" rx="5" fill="#21314C"/>
+    <path d="M300 162 L300 285" stroke="#D1A66B" stroke-width="2.5" stroke-dasharray="6 4" opacity="0.8"/>
+    <circle cx="300" cy="145" r="6" fill="#C9A26B"/>
+    <path d="M194 166 Q216 218 258 228" stroke="#D1A66B" stroke-width="2.5" opacity="0.7" fill="none"/>
+    <path d="M406 166 Q384 218 342 228" stroke="#D1A66B" stroke-width="2.5" opacity="0.7" fill="none"/>
+    <path d="M236 130 L236 160 M364 130 L364 160 M300 130 L300 138" stroke="#182438" stroke-width="10" opacity="0.5"/>
+    <path d="M210 340 Q245 352 270 338 M330 338 Q355 352 390 340" stroke="#7A9CC9" stroke-width="24" opacity="0.16" stroke-linecap="round"/>
+    <path d="M208 420 Q242 435 268 418 M332 418 Q358 435 392 420" stroke="#7A9CC9" stroke-width="18" opacity="0.12" stroke-linecap="round"/>
+  </g>
+</svg>

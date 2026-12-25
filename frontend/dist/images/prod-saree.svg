@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#FDF8F5"/><stop offset="100%" stop-color="#EFE5E1"/></radialGradient>
+    <linearGradient id="silk" x1="150" y1="150" x2="450" y2="660" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#BA2840"/><stop offset="50%" stop-color="#8F192D"/><stop offset="100%" stop-color="#640E1D"/></linearGradient>
+    <linearGradient id="zari" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5D78A"/><stop offset="50%" stop-color="#D4A64A"/><stop offset="100%" stop-color="#B17F2B"/></linearGradient>
+    <filter id="sh" x="-15%" y="-10%" width="130%" height="130%"><feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#5B101E" opacity="0.22"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="672" rx="145" ry="18" fill="#5B101E" opacity="0.12"/>
+  <g filter="url(#sh)">
+    <path d="M180 155 Q300 130 420 155 L445 645 Q300 675 155 645 Z" fill="url(#silk)"/>
+    <path d="M210 155 L200 652 M245 150 L240 658 M280 148 L280 660 M320 148 L320 660 M355 150 L360 658 M390 155 L400 652" stroke="#FFFFFF" stroke-width="4" opacity="0.06"/>
+    <path d="M161 555 Q300 582 439 555 L445 645 Q300 675 155 645 Z" fill="url(#zari)"/>
+    <path d="M164 575 Q300 600 436 575 M158 625 Q300 650 442 625" stroke="#6E0F20" stroke-width="4" opacity="0.5" fill="none"/>
+    <path d="M180 155 L420 155 L425 220 Q300 238 175 220 Z" fill="url(#zari)"/>
+    <g fill="#F4D37D" opacity="0.72">
+      <circle cx="240" cy="300" r="6"/><circle cx="360" cy="300" r="6"/><circle cx="300" cy="360" r="7"/>
+      <circle cx="220" cy="430" r="6"/><circle cx="380" cy="430" r="6"/><circle cx="300" cy="480" r="7"/>
+    </g>
+    <path d="M170 220 L430 555" stroke="#F4D37D" stroke-width="2" stroke-dasharray="10 8" opacity="0.35"/>
+  </g>
+</svg>

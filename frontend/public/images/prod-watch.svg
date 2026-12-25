@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#FCFAF7"/><stop offset="100%" stop-color="#EDE7DF"/></radialGradient>
+    <linearGradient id="strap" x1="250" y1="110" x2="350" y2="690" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#A6703E"/><stop offset="50%" stop-color="#87552B"/><stop offset="100%" stop-color="#693F1C"/></linearGradient>
+    <linearGradient id="steel" x1="185" y1="285" x2="415" y2="515" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#E7E9ED"/><stop offset="50%" stop-color="#B9BFC9"/><stop offset="100%" stop-color="#848C98"/></linearGradient>
+    <filter id="sh" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#2D2014" opacity="0.22"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="712" rx="95" ry="14" fill="#2D2014" opacity="0.1"/>
+  <g filter="url(#sh)">
+    <rect x="242" y="105" width="116" height="590" rx="22" fill="url(#strap)"/>
+    <path d="M254 125 L254 675 M346 125 L346 675" stroke="#D5A678" stroke-width="2" stroke-dasharray="6 6" opacity="0.6"/>
+    <circle cx="300" cy="590" r="6" fill="#462811"/><circle cx="300" cy="620" r="6" fill="#462811"/><circle cx="300" cy="650" r="6" fill="#462811"/>
+    <rect x="405" y="384" width="22" height="32" rx="6" fill="url(#steel)"/>
+    <circle cx="300" cy="400" r="122" fill="url(#steel)"/>
+    <circle cx="300" cy="400" r="106" fill="#242933"/>
+    <g stroke="#DCE0E7" stroke-width="3" stroke-linecap="round">
+      <line x1="300" y1="312" x2="300" y2="328"/><line x1="300" y1="472" x2="300" y2="488"/>
+      <line x1="212" y1="400" x2="228" y2="400"/><line x1="372" y1="400" x2="388" y2="400"/>
+    </g>
+    <circle cx="262" cy="400" r="24" stroke="#5D6472" stroke-width="2"/><circle cx="338" cy="400" r="24" stroke="#5D6472" stroke-width="2"/>
+    <line x1="300" y1="400" x2="300" y2="338" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+    <line x1="300" y1="400" x2="348" y2="375" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="400" x2="262" y2="452" stroke="#D18E5A" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="300" cy="400" r="7" fill="#D18E5A"/>
+  </g>
+</svg>

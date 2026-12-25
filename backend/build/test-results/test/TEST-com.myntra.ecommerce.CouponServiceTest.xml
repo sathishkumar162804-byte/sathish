@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.myntra.ecommerce.CouponServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-23T04:23:25.714Z" hostname="LAPTOP-JVTBJKFL" time="0.148">
+  <properties/>
+  <testcase name="capsPercentCouponAtMaximumDiscount()" classname="com.myntra.ecommerce.CouponServiceTest" time="0.099"/>
+  <testcase name="rejectsCouponBelowMinimumOrder()" classname="com.myntra.ecommerce.CouponServiceTest" time="0.012"/>
+  <testcase name="appliesFlatCouponWhenThresholdMet()" classname="com.myntra.ecommerce.CouponServiceTest" time="0.001"/>
+  <testcase name="rejectsUnknownCoupon()" classname="com.myntra.ecommerce.CouponServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

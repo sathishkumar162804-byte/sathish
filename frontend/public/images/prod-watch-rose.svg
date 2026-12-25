@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%"><stop offset="0%" stop-color="#FDF8F7"/><stop offset="100%" stop-color="#F1E6E4"/></radialGradient>
+    <linearGradient id="rose" x1="220" y1="120" x2="380" y2="680" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ECC0B3"/><stop offset="50%" stop-color="#D49B8C"/><stop offset="100%" stop-color="#B37768"/></linearGradient>
+    <filter id="sh" x="-20%" y="-10%" width="140%" height="130%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#5E3830" opacity="0.2"/></filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="705" rx="85" ry="13" fill="#5E3830" opacity="0.09"/>
+  <g filter="url(#sh)">
+    <rect x="260" y="120" width="80" height="560" rx="14" fill="url(#rose)"/>
+    <g stroke="#9D6658" stroke-width="2" opacity="0.32">
+      <line x1="260" y1="150" x2="340" y2="150"/><line x1="260" y1="170" x2="340" y2="170"/><line x1="260" y1="190" x2="340" y2="190"/>
+      <line x1="260" y1="210" x2="340" y2="210"/><line x1="260" y1="230" x2="340" y2="230"/><line x1="260" y1="570" x2="340" y2="570"/>
+      <line x1="260" y1="590" x2="340" y2="590"/><line x1="260" y1="610" x2="340" y2="610"/><line x1="260" y1="630" x2="340" y2="630"/>
+      <line x1="260" y1="650" x2="340" y2="650"/>
+    </g>
+    <circle cx="300" cy="400" r="108" fill="url(#rose)"/>
+    <circle cx="300" cy="400" r="92" fill="#FFF9F7"/>
+    <circle cx="300" cy="400" r="88" stroke="#E2C7BE" stroke-width="1"/>
+    <line x1="300" y1="400" x2="300" y2="342" stroke="#9F6A5C" stroke-width="4" stroke-linecap="round"/>
+    <line x1="300" y1="400" x2="344" y2="418" stroke="#9F6A5C" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="300" cy="400" r="5" fill="#B37768"/>
+  </g>
+</svg>
